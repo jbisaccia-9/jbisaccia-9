@@ -8,7 +8,7 @@ organizations that had to adopt them; the last two building production AI.
 
 ## The *-gate* projects
 
-Fifteen small, complete harnesses with one thesis: **nothing ships until it
+Sixteen small, complete harnesses with one thesis: **nothing ships until it
 passes a gate — and the gate itself must be earned.**
 
 | repo | the gate | the claim it protects |
@@ -28,6 +28,7 @@ passes a gate — and the gate itself must be earned.**
 | [redline-gate](https://github.com/jbisaccia-9/redline-gate) | a model proposes fixes to a draft as tracked changes in the author's own file, and nothing is delivered unless every edit is anchored to real text, cites a verified rule and adds no number nobody supplied, every item is checked, rejecting all changes gives back the original, and changes from earlier notes survive later rounds — eight counterexamples must be refused in CI | "every change is cited, reversible, and approved" |
 | [lens-gate](https://github.com/jbisaccia-9/lens-gate) | an AI answer or dashboard edit reaches a person only if it ran under their own session, every query stayed inside their role's connections, every chart landed in a collection they curate, Metabase agrees with the directory about who they are, and every number traces to a result the gate re-ran as them — six counterexamples must be refused in CI, each for its own rule | "the chatbot only shows you what your own dashboards could" |
 | [watch-gate](https://github.com/jbisaccia-9/watch-gate) | a security monitor for AI agents whose chat assistant can only call 9 fixed, typed queries — free-form KQL, smuggled params and model-initiated closes are refused across 22 cases × 5 runs, only a person's single-use button press can acknowledge or close an incident, and only deterministic rules may raise CRITICAL | "the AI agents are being watched, and the watcher can't be turned against us" |
+| [approve-gate](https://github.com/jbisaccia-9/approve-gate) | an MCP proxy where reads pass, writes are held, and unlisted tools are refused; a write runs only after its owner presses Approve in an inbox, bound to the exact frozen arguments by hash and an inbox-only nonce, single use and time-limited, and the policy alone decides what counts as a write, whatever the tool says about itself. 15 attack tests run through real MCP clients in CI | "the agent asks before it acts, and it can't approve itself" |
 
 ## The site that fronts them
 
