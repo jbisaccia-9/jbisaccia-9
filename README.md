@@ -57,6 +57,16 @@ inspired by [*I Gave an AI a Body*](https://www.media.mit.edu/projects/i-gave-an
 by Cyrus Clarke (Tangible Media Group, MIT Media Lab).
 
 
+## Tool experiments
+
+Newer concepts and tools I'm trying out as I mess with them. Each one is built
+to learn what a tool can really do end to end, with the same discipline as
+everything above: runnable, tested, and honest about what it can't do.
+
+| repo | the experiment | built with |
+|---|---|---|
+| [bark-gate](https://github.com/jbisaccia-9/bark-gate) | a dog video "translator" (bark DSP + DogFACS facial cues, 7 languages, [live demo](https://jbisaccia-9.github.io/bark-gate/)) behind a B1–B7 gate that refuses invented human stories, breed-blind pitch, overclaimed certainty, dropped languages, and leaked secrets — then run against live Gemini, Claude, and OpenAI on a known-answer set of real, openly licensed clips | Google Antigravity end to end, with Claude Code on the revisions to deploy, harden, and fix what the first live runs exposed |
+
 ## For fun
 
 Small, complete browser experiments built to be played, with no business claim
