@@ -42,15 +42,15 @@ CI-checked, and honest about
 its limits — every dataset is synthetic, and each README states what the tool
 *cannot* do alongside what it can.
 
-## The live experiment
+## The long-running experiment
 
 | repo | the gate | the claim it protects |
 |---|---|---|
-| [identity-gate](https://github.com/jbisaccia-9/identity-gate) | an autonomous self-study agent whose performed introspection (a JSON field) is never trusted as reasoning — only the API's thinking trace counts as telemetry, ...logged append-only and kept strictly separate — rendered on a [live map](https://jbisaccia-9.github.io/identity-gate/) of every path the agent walks" |
+| [identity-gate](https://github.com/jbisaccia-9/identity-gate) | an autonomous self-study agent whose performed introspection (a JSON field) is never trusted as reasoning — only the API's thinking trace counts as telemetry, ...logged append-only and kept strictly separate — rendered on a [map](https://jbisaccia-9.github.io/identity-gate/) of every path the agent walks" |
 
-The [live map](https://jbisaccia-9.github.io/identity-gate/) republishes its last-walked path, declared form, and confidence from sanitized telemetry every 15 minutes — shape, never content.
+The [map](https://jbisaccia-9.github.io/identity-gate/) shows the last recorded run (September 5, 2026, loop 3,240): its path, declared form, and confidence from sanitized telemetry — shape, never content.
 
-A continuously running agent on an isolated Linux account with no goal, no
+An agent that ran continuously on an isolated Linux account with no goal, no
 personality, and no knowledge of its own infrastructure — communicating over
 WhatsApp, with an optional Raspberry Pi + LCD as physical form. Loosely
 inspired by [*I Gave an AI a Body*](https://www.media.mit.edu/projects/i-gave-an-ai-a-body/overview/)
@@ -77,7 +77,7 @@ attached.
 | [gorilla-protocol](https://github.com/jbisaccia-9/gorilla-protocol) | a from-scratch, content-first Unreal Engine 5.8 rebuild targeting one authored ten-minute spy-FPS vertical slice; the rejected procedural build and the Java/WebGL iterations remain preserved in the same Git history, while the paid GPU host stays stopped until local quality approval | an original Italian-speaking gorilla operative with physical-comedy mechanics, tactical encounters, and a deliberately silly banana obsession |
 | [monkey-no-fly-zone](https://github.com/jbisaccia-9/monkey-no-fly-zone) | a [playable 3D survival flight game](https://jbisaccia-9.github.io/monkey-no-fly-zone/) with streamed cities, fighter formations, homing missiles, return fire, and desktop and touch controls | a mechanically winged monkey flying head-first through escalating military airspace |
 
-Monkey No-Fly Zone began as a small 2D arcade experiment and was rebuilt with a master 3D design audit plus focused AI sub-agents for the player rig, city streaming, combat, effects, audio, mobile UI, and release QA. The current release bundles seven modules into 621.1 KB, verifies 29 DOM hooks and six automated tests, and ships as a self-contained 4.83 MB HTML game.
+Monkey No-Fly Zone began as a small 2D arcade experiment and was rebuilt with a master 3D design audit plus focused AI sub-agents for the player rig, city streaming, combat, effects, audio, mobile UI, and release QA. The current release bundles ten modules into 685.8 KB, verifies 99 DOM hooks, passes eleven automated tests, and ships as a self-contained 25.68 MB HTML game.
 
 ## Elsewhere
 
