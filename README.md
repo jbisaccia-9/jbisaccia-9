@@ -18,6 +18,11 @@ passes a gate — and the gate itself must be earned.**
 - **[verify-gate](https://github.com/jbisaccia-9/verify-gate)**: an AI-drafted letter can't be sent with a fact the records don't support.
 - **[watch-gate](https://github.com/jbisaccia-9/watch-gate)**: security monitoring for AI agents, where fixed rules raise critical alerts and only a person can close an incident.
 
+### Open-source contributions
+
+- **[Presidio](https://github.com/data-privacy-stack/presidio)** (open-source PII detection): found that five US healthcare ID detectors missed phrasing like "my claim number is 12345678", and submitted a fix with 21 new tests ([#2701](https://github.com/data-privacy-stack/presidio/pull/2701), in review). Also reported a false-positive problem in NPI detection, with measurements ([#2702](https://github.com/data-privacy-stack/presidio/issues/2702)).
+- **[Awesome AI Governance](https://github.com/agentrust-io/awesome-ai-governance)**: perm-gate, phi-gate and trade-gate are listed after maintainer review.
+
 ### All sixteen
 
 | repo | the gate | the claim it protects |
